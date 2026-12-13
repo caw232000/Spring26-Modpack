@@ -316,6 +316,11 @@ hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "ce79018f8560114e1412cf2870cfe8302348dea156041f938eb224d942ab0e16"
+metafile = true
+
+[[files]]
 file = "mods/modelfix.pw.toml"
 hash = "ab170eabaeec3e80c59e850a7d8aee32edfffd6a1e40e2c2f44575c69d122054"
 metafile = true
