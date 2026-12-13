@@ -37,12 +37,12 @@ metafile = true
 
 [[files]]
 file = "mods/artifacts.pw.toml"
-hash = "2de33e7d757cfa1108b05247cb59f6db2f08000af824da328322d78cdb7c4c4d"
+hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
 metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "3532dc27491200e1b87b5d94e155e082e6aa868e4d13ac3436fe87f9ff92487d"
+hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
 
 [[files]]
@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/buildcraft-community-edition.pw.toml"
-hash = "81427ed7368ada1cf7dcb112bd0a9a3af1746d739ed3b19f8ca80285aba97723"
+hash = "8d68b2d513fe2df21f2a469cc10308dffc2c509cd0243f9aa23f2d1aec08c772"
 metafile = true
 
 [[files]]
@@ -107,7 +107,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
+hash = "053abf86370543c8a257205ee12332db38ab0d856782cd7cbd7193d4a2974d06"
 metafile = true
 
 [[files]]
@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "60e4859eded87aeb998773909a760cbe8166697c7472d410320916c3cd9b32fe"
+hash = "a73ca58da418f75c7a483c056e8fa45f502b5eff9354985fb0a03bb3e43bd103"
 metafile = true
 
 [[files]]
@@ -187,7 +187,7 @@ metafile = true
 
 [[files]]
 file = "mods/dynamictrees.pw.toml"
-hash = "cda0e449b35fcfa1d41a7612c1d29fdad22c0aec255e3e9524b9ea6eb2ce0e28"
+hash = "97ce53e4f142f457e522d9d6a5aaf1182567dd6e2418fb0775d0f1777342e52d"
 metafile = true
 
 [[files]]
@@ -207,12 +207,12 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "fbad2488da791994cbb4a0541e2dd22c536dbe6ca8f7edfdd9af12120e283fd2"
+hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
 metafile = true
 
 [[files]]
 file = "mods/explorify.pw.toml"
-hash = "6adce6422e74091638dbd7872270ee58d9a22dc18340580f809cc50c739e0d4f"
+hash = "133a8fa53146424351e19d604b1d47a100797a3361b8cb3c2ee8971ee84f63b4"
 metafile = true
 
 [[files]]
@@ -222,7 +222,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "7ffae05c3b8101588b231db8116c34b36a77a0c6e6d7e6af867ae1c5b47e4d10"
+hash = "853f2039732e29bee9d6a2654df5b3e7d24c65f4a2e036e80016391d7d7cc7b8"
 metafile = true
 
 [[files]]
@@ -267,7 +267,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "6489606cef08f3f72bb4002655171a1b04efbf64b6cd4f42981d6b392738a0ce"
+hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
 metafile = true
 
 [[files]]
@@ -282,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-zoom.pw.toml"
-hash = "589b370ffcef405a00daafc5bfa6febaeafef81aa797a3cb63a49555db90fd76"
+hash = "d3936a59df6e06c3a5857a7de51023b3a824ee9b9d37d00fca809e9f18ce57ec"
 metafile = true
 
 [[files]]
@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "70a4ecd9d0c04ad20aeb976c1ee28933ce48a0a1f43df42deafaeb2ad7235297"
+hash = "4ddbcb4b40cfb767f4b57e031c9e7c2aabd99b3ee172e9639f79367428f1fd0c"
 metafile = true
 
 [[files]]
@@ -322,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "f35748c9b332d0ff68203197dd648b9daf9b8e1c4060a3222d3e91cd08860637"
+hash = "e67b43824f485b624ab18d922f87678b31cd09039bb35846f265c9a139033565"
 metafile = true
 
 [[files]]
@@ -417,7 +417,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "d00f1385fedda2c3f45d423a390be65e440501e43c3ff4c81eea8eee7effc9e8"
+hash = "9869dd37811db66dd0ce07ff723c6e35e4fd855906b34af2b5cd2c13b21d1f5e"
 metafile = true
 
 [[files]]
@@ -447,7 +447,7 @@ metafile = true
 
 [[files]]
 file = "mods/terrablender.pw.toml"
-hash = "14117b94c456598c9acece143c7a0da3cf56d13182d035a74a2da8a52dd19cbd"
+hash = "64c3a0ec2e1a1759bda925487c525944d5d3877b73710805024bca6893bab1d3"
 metafile = true
 
 [[files]]
@@ -467,12 +467,12 @@ metafile = true
 
 [[files]]
 file = "mods/villagersplus.pw.toml"
-hash = "2b7714a5bf9a593fab5ac8d527e08c51ec15b92f428c1a32b9353f7bad9b6fc0"
+hash = "1f1242ada506e84c81966cbd534f00b6d426431040a4f87011d74f5cf3b6a000"
 metafile = true
 
 [[files]]
 file = "mods/villagerstradingplus.pw.toml"
-hash = "3a38506fc404527dc60e6d9fc11f449378543fbcae366508397e38a0a8bb9f50"
+hash = "fb50e9b1f925453bbbaed3fb99eaba22fcd490822da9c9a142e9aa3f1a6c1a67"
 metafile = true
 
 [[files]]
@@ -497,12 +497,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "fc026fe30861cf638c65c8035672a23218cce280a4cc253040c6a373d9ec023b"
+hash = "7f87fe777d2f09bf5f19f06dc69b60023bc8caf34cba74ab6b62005cf184b348"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "9a9f89cfcab6064a650493ad8e13c7850ab50428a5c0cfc831789cb1535bb528"
+hash = "5290b1a5c4624ba20a080385052eb55cfdc42170dfc5cd5aeecd570115d5f947"
 metafile = true
 
 [[files]]

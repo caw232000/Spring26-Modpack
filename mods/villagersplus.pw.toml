@@ -1,13 +1,13 @@
 name = "VillagersPlus"
-filename = "villagersplus-forge-mc1.20.1-4.0.0.jar"
+filename = "villagersplus-forge-mc1.20.1-4.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/oHGMwNDR/versions/GqXtCYDa/villagersplus-forge-mc1.20.1-4.0.0.jar"
+url = "https://cdn.modrinth.com/data/oHGMwNDR/versions/tk2LoRa0/villagersplus-forge-mc1.20.1-4.1.1.jar"
 hash-format = "sha512"
-hash = "3ad13f2753755831c72a85361fa508cff44b26f1b0a6243134695385ec5a09d51c76a43276d439bdc88158acd7d3c9bd0e07b097c889c49a591ef45ff5f99ea6"
+hash = "3d4569b5f462162db51c1208c83e541d8eac2b0bf8a23e445e17fe4b7e19db2375b667b2e6c9f9cc6a2bd56e872a32e932bf1694d9f9d7dc88fab48d923dd0e0"
 
 [update]
 [update.modrinth]
 mod-id = "oHGMwNDR"
-version = "GqXtCYDa"
+version = "tk2LoRa0"
