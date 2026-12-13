@@ -1,12 +1,12 @@
 name = "Spring26-Modpack"
 author = "cawris"
-version = "2.0.1"
+version = "2.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "bb9593c98d37b9f8abcbb5b2840071b80f8268f28daa1aa5fd04e7697f8477ba"
+hash = "63d2ce5310abdfe62ab414294b0425844522af8cdc293cfa531bc0c68f0cfedf"
 
 [versions]
 forge = "47.4.18"
